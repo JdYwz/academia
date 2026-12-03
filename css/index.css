@@ -1130,3 +1130,73 @@ a:hover {
   color: #202428;
   text-decoration: underline;
 }
+.venue-badges {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  vertical-align: middle;
+  margin: 3px 0 3px 6px;
+  max-width: 100%;
+}
+.page article a.venue-badge {
+  display: inline-block;
+  padding: 2px 7px;
+  border: 1px solid transparent;
+  border-radius: 5px;
+  font-family: system-ui, sans-serif;
+  font-size: 1.2rem;
+  font-style: normal;
+  font-weight: 600;
+  line-height: 1.5;
+  white-space: nowrap;
+  text-decoration: none;
+}
+.page article a.venue-badge.ccf-a {
+  color: #9b2941;
+  background: #fbecef;
+  border-color: #efccd4;
+}
+.page article a.venue-badge.ccf-b {
+  color: #805315;
+  background: #fff4dc;
+  border-color: #ead6aa;
+}
+.page article a.venue-badge.ccf-c {
+  color: #465567;
+  background: #eef1f5;
+  border-color: #d6dde7;
+}
+.page article a.venue-badge.cas-1 {
+  color: #17624e;
+  background: #e7f4ed;
+  border-color: #bbdfce;
+}
+.page article a.venue-badge.cas-2 {
+  color: #276b67;
+  background: #edf7f6;
+  border-color: #c4dedb;
+}
+.page article a.venue-badge.jcr-q1 {
+  color: #67418c;
+  background: #f2ecf8;
+  border-color: #dccbea;
+}
+.page article a.venue-badge:hover {
+  text-decoration: underline;
+}
+.rating-note {
+  margin: 12px 0 20px;
+  color: #5c6266;
+}
+.rating-note summary {
+  cursor: pointer;
+  font-size: 1.4rem;
+}
+.rating-note p {
+  font-size: 1.4rem !important;
+}
+@media (max-width: 34em) {
+  .venue-badges {
+    margin-left: 0;
+  }
+}
