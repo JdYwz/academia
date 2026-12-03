@@ -1138,7 +1138,7 @@ a:hover {
   margin: 3px 0 3px 6px;
   max-width: 100%;
 }
-.page article a.venue-badge {
+.page article .venue-badge {
   display: inline-block;
   padding: 2px 7px;
   border: 1px solid transparent;
@@ -1151,38 +1151,35 @@ a:hover {
   white-space: nowrap;
   text-decoration: none;
 }
-.page article a.venue-badge.ccf-a {
+.page article .venue-badge.ccf-a {
   color: #9b2941;
   background: #fbecef;
   border-color: #efccd4;
 }
-.page article a.venue-badge.ccf-b {
+.page article .venue-badge.ccf-b {
   color: #805315;
   background: #fff4dc;
   border-color: #ead6aa;
 }
-.page article a.venue-badge.ccf-c {
+.page article .venue-badge.ccf-c {
   color: #465567;
   background: #eef1f5;
   border-color: #d6dde7;
 }
-.page article a.venue-badge.cas-1 {
+.page article .venue-badge.cas-1 {
   color: #17624e;
   background: #e7f4ed;
   border-color: #bbdfce;
 }
-.page article a.venue-badge.cas-2 {
+.page article .venue-badge.cas-2 {
   color: #276b67;
   background: #edf7f6;
   border-color: #c4dedb;
 }
-.page article a.venue-badge.jcr-q1 {
+.page article .venue-badge.jcr-q1 {
   color: #67418c;
   background: #f2ecf8;
   border-color: #dccbea;
-}
-.page article a.venue-badge:hover {
-  text-decoration: underline;
 }
 .rating-note {
   margin: 12px 0 20px;
